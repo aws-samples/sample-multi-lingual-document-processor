@@ -13,7 +13,7 @@ pdfplumber==0.11.7
 
 # Install image processing libraries
 # removed opencv-python-headless==4.8.1.78 \
-Pillow==11.3.0 #11.2.1 
+Pillow==12.1.1 #11.2.1 
 opencv-python==4.11.0.86 
 pdf2image==1.17.0
 
